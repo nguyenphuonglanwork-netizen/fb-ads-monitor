@@ -78,14 +78,20 @@ def scrape_page_ads(page, page_name: str):
 
         for (const tNode of timeNodes) {
             let card = tNode;
-            for (let i = 0; i < 12; i++) {
+            let bestCard = null;
+            for (let i = 0; i < 16; i++) {
                 if (!card.parentElement) break;
                 card = card.parentElement;
                 const text = card.innerText || "";
-                if (text.includes("Library ID:") || text.includes("ID thư viện:")) {
-                    break;
+                const hasId = text.includes("Library ID:") || text.includes("ID thư viện:");
+                const hasMedia = !!(card.querySelector("video") || card.querySelector("img[src*='scontent'], img[src*='fbcdn']"));
+                const hasDetailsBtn = text.includes("See ad details") || text.includes("Xem chi tiết quảng cáo");
+                if (hasId && (hasMedia || hasDetailsBtn)) {
+                    bestCard = card;
+                    if (hasMedia) break;
                 }
             }
+            card = bestCard || card;
             if (!card) continue;
             const fullText = card.innerText || "";
             const idMatch = fullText.match(/(?:Library ID:|ID thư viện:)\\s*(\\d+)/i);
@@ -122,7 +128,7 @@ def scrape_page_ads(page, page_name: str):
             // Clean content
             const lines = fullText.split("\\n").map(s => s.trim()).filter(Boolean);
             const contentLines = lines.filter(l =>
-                !/^(Library ID:|ID thư viện:|Started running on|Bắt đầu chạy từ|See ad details|Xem chi tiết quảng cáo|Active|Hoạt động|Sponsored|Được tài trợ)/i.test(l)
+                !/^(Library ID:|ID thư viện:|Started running on|Bắt đầu chạy từ|See ad details|Xem chi tiết quảng cáo|Active|Hoạt động|Sponsored|Được tài trợ|Low impression count|Platforms|Open Dropdown)/i.test(l)
             );
             const content = contentLines.slice(0, 12).join("\\n");
 
