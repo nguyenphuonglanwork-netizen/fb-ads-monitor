@@ -1,0 +1,38 @@
+name: Auto Scrape Facebook Ads
+
+on:
+  schedule:
+    # Tự động chạy mỗi 30 phút 24/7 (kể cả khi tắt máy)
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install playwright
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: Run Facebook Ads Scraper
+        run: python cloud_scraper.py
+
+      - name: Commit and push updated preview
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add index.html ads_preview.html
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto update ads preview" && git push)
