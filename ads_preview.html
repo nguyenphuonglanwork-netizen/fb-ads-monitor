@@ -1,0 +1,1982 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bản Xem Trước Sản Phẩm (Ads Preview)</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f0f2f5; margin: 20px; }
+        .header { text-align: center; margin-bottom: 30px; }
+        .updated { font-size: 13px; color: #65676b; margin-top: 6px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+        .card { background: white; border-radius: 12px; padding: 15px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); display: flex; flex-direction: column; }
+        .media-container { width: 100%; height: 300px; background: #000; border-radius: 8px; overflow: hidden; margin-bottom: 15px; position: relative; display: flex; align-items: center; justify-content: center; }
+        .media { max-width: 100%; max-height: 100%; object-fit: contain; }
+        .section-box { background: #f8f9fa; border: 1px solid #e4e6eb; border-radius: 8px; margin-bottom: 12px; overflow: hidden; }
+        .box-header { display: flex; justify-content: space-between; align-items: center; background: #e4e6eb; padding: 8px 12px; font-size: 14px; }
+        .box-content { padding: 10px 12px; font-size: 14px; color: #1c1e21; white-space: pre-wrap; line-height: 1.5; max-height: 150px; overflow-y: auto; }
+        .box-link { padding: 10px 12px; font-size: 14px; word-break: break-all; }
+        .btn { display: block; padding: 10px 15px; color: white; text-decoration: none; border-radius: 6px; font-weight: bold; text-align: center; margin-bottom: 10px; cursor: pointer; border: none; font-size: 14px; width: 100%; box-sizing: border-box; }
+        .btn-copy { background: #1877f2; color: white; padding: 4px 10px; font-size: 12px; border-radius: 4px; border: none; cursor: pointer; font-weight: bold; width: auto; margin: 0; }
+        .btn-copy:hover { background: #166fe5; }
+        .btn-download { background: #4CAF50; margin-top: auto; }
+        .btn-download:hover { background: #45a049; }
+        .page-info { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; border-bottom: 1px solid #eee; padding-bottom: 10px; gap: 10px; }
+        .page-name { font-weight: bold; font-size: 16px; color: #050505; }
+        .time { font-size: 13px; color: #e41e3f; font-weight: bold; text-align: right; }
+        .badge { position: absolute; top: 10px; left: 10px; background: rgba(0,0,0,0.7); color: white; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: bold; }
+    </style>
+    <script>
+        function copyText(btn) {
+            let textDiv = btn.parentElement.nextElementSibling;
+            let text = textDiv.innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                let oldText = btn.innerText;
+                btn.innerText = "Đã Copy! ✔";
+                btn.style.background = "#4CAF50";
+                setTimeout(() => {
+                    btn.innerText = oldText;
+                    btn.style.background = "#1877f2";
+                }, 2000);
+            });
+        }
+    </script>
+</head>
+<body>
+    <div class="header">
+        <h2>📱 Quản Lý Sản Phẩm Tiềm Năng</h2>
+        <p>Quảng cáo mới nhất (24h). Tự động cập nhật qua GitHub Actions.</p>
+        <div class="updated">🕒 Cập nhật lần cuối: <strong>11:46:58 23/12/2026 (GMT+7)</strong></div>
+    </div>
+    <div class="grid">
+
+        <div class="card" id="ad_0" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Rablaisie cool</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_1" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Bebuyby new</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_2">
+            <div class="page-info">
+                <span class="page-name">Munichsunny Shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 12 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_3">
+            <div class="page-info">
+                <span class="page-name">Munichsunny Shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 16 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_4">
+            <div class="page-info">
+                <span class="page-name">Munichsunny Shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 16 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_5">
+            <div class="page-info">
+                <span class="page-name">Munichsunny Shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 12 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_6" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Evermoreby shop</h3>
+            <p style="color: #333;">Đã quét 2 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_7" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Komfory</h3>
+            <p style="color: #333;">Đã quét 11 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_8" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Eurshap</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_9" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Seattleget</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_10" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Project Montessori</h3>
+            <p style="color: #333;">Đã quét 29 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_11" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Britneed shop</h3>
+            <p style="color: #333;">Đã quét 14 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_12" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Velaukgoods</h3>
+            <p style="color: #333;">Đã quét 29 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_13" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Colody.de</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_14" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Newbeew</h3>
+            <p style="color: #333;">Đã quét 29 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_15" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Consecutivte-T</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_16" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Norbbshop</h3>
+            <p style="color: #333;">Đã quét 29 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_17" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Sakertool</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_18" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Nidfbuy.HK</h3>
+            <p style="color: #333;">Đã quét 26 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_19" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Mozy</h3>
+            <p style="color: #333;">Đã quét 22 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_20" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Brittrove</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_21" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Faobunricate.UN03</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_22" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Copenrain Shop</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_23">
+            <div class="page-info">
+                <span class="page-name">AltaMoro Patio</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 4 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Platforms
+​
+​
+​
+​</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_24">
+            <div class="page-info">
+                <span class="page-name">AltaMoro Patio</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 11 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+&lt;100</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_25">
+            <div class="page-info">
+                <span class="page-name">AltaMoro Patio</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 11 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+&lt;100</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_26">
+            <div class="page-info">
+                <span class="page-name">AltaMoro Patio</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 16 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+&lt;100</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_27" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Bueaew gift</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_28">
+            <div class="page-info">
+                <span class="page-name">Voalsz shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 14 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Platforms
+​
+​
+​
+​</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_29">
+            <div class="page-info">
+                <span class="page-name">Voalsz shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 14 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Platforms
+​
+​
+​
+​</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_30">
+            <div class="page-info">
+                <span class="page-name">Voalsz shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 14 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+Impressions:
+100 - 999</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_31" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Identicaly</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_32" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Wantcharm</h3>
+            <p style="color: #333;">Đã quét 4 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_33" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Mustbbuy</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_34" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Sunnygod</h3>
+            <p style="color: #333;">Đã quét 28 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_35" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Kefnuxrapo Rich</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_36" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Nishomee shop</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_37" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Letemall us</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_38">
+            <div class="page-info">
+                <span class="page-name">Chacshop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 12 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_39">
+            <div class="page-info">
+                <span class="page-name">Chacshop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 12 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_40">
+            <div class="page-info">
+                <span class="page-name">Chacshop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 12 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Platforms
+​
+​
+​
+​
+​
+Transparency by location
+​</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_41" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Optimisticn.shop</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_42" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Kimuse_ph</h3>
+            <p style="color: #333;">Đã quét 15 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_43" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Yunup 優選</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_44" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Freeskyd store</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_45" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Brothertitchs-01</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_46" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Blessrich-A</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_47" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Choosemuc Choose</h3>
+            <p style="color: #333;">Đã quét 28 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_48" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Ahlet-W</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_49" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Invariablyn.com</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_50" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Yumiky</h3>
+            <p style="color: #333;">Đã quét 29 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_51" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Londonwind</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_52" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Chicshouse</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_53" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Allwish</h3>
+            <p style="color: #333;">Đã quét 29 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_54" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Auraivo</h3>
+            <p style="color: #333;">Đã quét 20 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_55" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Evelyn Brooks</h3>
+            <p style="color: #333;">Đã quét 24 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_56" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Home &amp; Kitchen-U1</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_57" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Coptionruise</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_58" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Intentionalk.LK</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_59" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Couirageous.KI11</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_60" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Yasuxi US</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_61" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Londonnk</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_62" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Mytrendyes Favorites</h3>
+            <p style="color: #333;">Đã quét 3 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_63" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Tangerind us</h3>
+            <p style="color: #333;">Đã quét 10 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_64" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Beautidollee us</h3>
+            <p style="color: #333;">Đã quét 3 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_65" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Norbb Shop</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_66" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Brothertitchs</h3>
+            <p style="color: #333;">Đã quét 29 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_67" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Gullveigapp gift</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_68" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Bestusly shop</h3>
+            <p style="color: #333;">Đã quét 28 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_69" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Cehklnqtv Style Warehouse</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_70" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Etercitenal.ET02</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_71" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Strucitural-7</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_72" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Aurora UK</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_73" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Aurora US</h3>
+            <p style="color: #333;">Đã quét 28 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_74" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">aurora07.com</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_75" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Loribeaut . Go</h3>
+            <p style="color: #333;">Đã quét 21 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_76" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Tuvkibreth Life</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_77" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Bustatio-home</h3>
+            <p style="color: #333;">Đã quét 6 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_78" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Scerich.shop</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_79" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Gerwant</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_80" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Londonget gift</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_81" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Goodsgoo</h3>
+            <p style="color: #333;">Đã quét 28 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_82">
+            <div class="page-info">
+                <span class="page-name">Focount</span>
+                <span class="time">⏱️ Dec 21, 2026 · Total active time 18 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Platforms
+​
+​
+​
+​
+​
+Transparency by location
+​</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_83" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Betifull shop</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_84" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Cuoeo shop</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_85" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Manchestore</h3>
+            <p style="color: #333;">Đã quét 29 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_86" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Materialnear.per1</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_87" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Ahabitual</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_88" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Expturelmp/i</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_89" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Revealmean/A</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_90" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Second-materialnear</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_91" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Spainho us</h3>
+            <p style="color: #333;">Đã quét 25 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_92" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Lisaonly store</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_93" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Britneed home</h3>
+            <p style="color: #333;">Đã quét 8 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_94" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Sverigeify</h3>
+            <p style="color: #333;">Đã quét 29 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_95">
+            <div class="page-info">
+                <span class="page-name">Meraveil</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 17 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_96">
+            <div class="page-info">
+                <span class="page-name">Meraveil</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 12 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_97">
+            <div class="page-info">
+                <span class="page-name">Meraveil</span>
+                <span class="time">⏱️ Dec 21, 2026 · Total active time 19 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_98">
+            <div class="page-info">
+                <span class="page-name">Meraveil</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 12 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_99">
+            <div class="page-info">
+                <span class="page-name">Meraveil</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 12 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+&lt;100
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_100">
+            <div class="page-info">
+                <span class="page-name">Meraveil</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 17 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+&lt;100
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_101">
+            <div class="page-info">
+                <span class="page-name">Meraveil</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 12 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+&lt;100
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_102" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">NordlMorning shop</h3>
+            <p style="color: #333;">Đã quét 5 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_103" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Medivaa</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_104" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Yammylove</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_105" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Detroland</h3>
+            <p style="color: #333;">Đã quét 15 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_106" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Electriciany.IC07</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_107" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Asunitedly,4</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_108" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Ctleydistin_H</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_109" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Aneedpicks</h3>
+            <p style="color: #333;">Đã quét 29 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_110" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Nominateh</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_111" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Electriciany.EC03</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_112" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Accurateg.TE08</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_113" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Frequentlyk.EL13</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_114" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Passioninbuy UY</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_115" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Roundreverse</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_116" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Frequentlyk.TY15</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_117" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Conationfirm.EM30</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_118" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Ingeniousn.NG06</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_119" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Determinatio.RM06</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_120" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Ctleydistin.NC06</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_121" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Conationfirm.PL29</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_122" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Attentionh.com</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_123" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Frequentlyk.QU04</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_124" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Referencep</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_125" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Appreciarel.SR37</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_126" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Transferk2l</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_127" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Yooyapp.online</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_128" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Nicetopu</h3>
+            <p style="color: #333;">Đã quét 28 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_129">
+            <div class="page-info">
+                <span class="page-name">Scomeri</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 12 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_130">
+            <div class="page-info">
+                <span class="page-name">Scomeri</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 12 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_131">
+            <div class="page-info">
+                <span class="page-name">Scomeri</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 12 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_132">
+            <div class="page-info">
+                <span class="page-name">Scomeri</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 11 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_133">
+            <div class="page-info">
+                <span class="page-name">Scomeri</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 13 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_134">
+            <div class="page-info">
+                <span class="page-name">Scomeri</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 13 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_135">
+            <div class="page-info">
+                <span class="page-name">Focount Shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 8 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_136">
+            <div class="page-info">
+                <span class="page-name">Focount Shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 11 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_137">
+            <div class="page-info">
+                <span class="page-name">Focount Shop</span>
+                <span class="time">⏱️ Dec 22, 2026</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Platforms
+​
+​
+​
+​
+​
+Transparency by location
+​</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_138">
+            <div class="page-info">
+                <span class="page-name">Focount Shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 11 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_139">
+            <div class="page-info">
+                <span class="page-name">Focount Shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 14 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_140">
+            <div class="page-info">
+                <span class="page-name">Focount Shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 14 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+&lt;100
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_141">
+            <div class="page-info">
+                <span class="page-name">Focount Shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 8 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+&lt;100
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_142">
+            <div class="page-info">
+                <span class="page-name">Focount Shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 2 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+&lt;100
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_143" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Koyoata sunshine</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_144" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Ndreasdw com</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_145" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Wendydy</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_146" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Ypzvx</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_147" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">BostonRain</h3>
+            <p style="color: #333;">Đã quét 26 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_148" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Koyoata gift</h3>
+            <p style="color: #333;">Đã quét 29 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_149" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Harwhb-uk</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_150" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Keaoza shop</h3>
+            <p style="color: #333;">Đã quét 9 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_151" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Commendin pl</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_152" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">London NK</h3>
+            <p style="color: #333;">Đã quét 29 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_153" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">Emiliyc cool</h3>
+            <p style="color: #333;">Không tìm thấy quảng cáo đang hoạt động</p>
+        </div>
+
+        <div class="card" id="ad_154" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">LilleGet</h3>
+            <p style="color: #333;">Đã quét 22 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_155">
+            <div class="page-info">
+                <span class="page-name">Yahory shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 13 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_156">
+            <div class="page-info">
+                <span class="page-name">Yahory shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 13 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_157">
+            <div class="page-info">
+                <span class="page-name">Yahory shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 13 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_158">
+            <div class="page-info">
+                <span class="page-name">Yahory shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 13 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_159">
+            <div class="page-info">
+                <span class="page-name">Yahory shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 13 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_160">
+            <div class="page-info">
+                <span class="page-name">Yahory shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 13 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_161">
+            <div class="page-info">
+                <span class="page-name">Yahory shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 13 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+&lt;100
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_162">
+            <div class="page-info">
+                <span class="page-name">Yahory shop</span>
+                <span class="time">⏱️ Dec 22, 2026 · Total active time 13 hrs</span>
+            </div>
+            <div class="media-container">
+                <div class="badge">📸 ẢNH</div>
+                <div style="color:#aaa;font-size:13px;">Không có media xem trước</div>
+            </div>
+            <div class="section-box">
+                <div class="box-header">
+                    <strong>📝 Nội dung quảng cáo</strong>
+                    <button class="btn-copy" onclick="copyText(this)">Copy Text</button>
+                </div>
+                <div class="box-content">​
+Low impression count
+​
+Platforms
+​
+​
+​
+​
+​
+Impressions:
+100 - 999
+Transparency by location</div>
+            </div>
+            <div class="section-box"><div class="box-header"><strong>🔗 Link Sản Phẩm</strong></div><div class="box-link">Không có link đích</div></div>
+            
+        </div>
+
+        <div class="card" id="ad_163" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">DallasWind US</h3>
+            <p style="color: #333;">Đã quét 29 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+        <div class="card" id="ad_164" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+            <h3 style="color: #d32f2f; margin-bottom: 8px;">RichBe UK</h3>
+            <p style="color: #333;">Đã quét 30 quảng cáo, nhưng KHÔNG CÓ cái nào mới trong 24h qua.</p>
+        </div>
+
+    </div>
+</body>
+</html>
