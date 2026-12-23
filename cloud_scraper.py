@@ -47,7 +47,9 @@ def scrape_page_ads(page, page_name: str):
     encoded = urllib.parse.quote(page_name)
     url = (
         f"https://www.facebook.com/ads/library/?active_status=active"
-        f"&ad_type=all&country=ALL&q={encoded}&search_type=keyword_unordered&media_type=all"
+        f"&ad_type=all&country=ALL&is_targeted_country=false&media_type=all"
+        f"&q={encoded}&search_type=keyword_unordered"
+        f"&sort_data[mode]=relevancy_monthly_grouped&sort_data[direction]=desc"
     )
     print(f"[*] Đang quét: {page_name}")
     page.goto(url, timeout=60000, wait_until="domcontentloaded")
