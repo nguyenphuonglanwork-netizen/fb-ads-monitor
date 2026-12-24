@@ -16,6 +16,40 @@ def load_pages():
         return [line.strip() for line in f if line.strip() and not line.strip().startswith("#")]
 
 
+def get_ad_age_seconds(time_str: str) -> float:
+    if not time_str or time_str == "N/A":
+        return float("inf")
+    t = time_str.lower()
+    if any(k in t for k in ["just now", "vừa xong"]):
+        return 0
+    m_min = re.search(r"(\d+)\s*(?:min|mins|phút)", t)
+    if m_min:
+        return int(m_min.group(1)) * 60
+    m_hr = re.search(r"(\d+)\s*(?:hr|hrs|giờ)", t)
+    if m_hr:
+        return int(m_hr.group(1)) * 3600
+    if any(k in t for k in ["hôm nay", "today"]):
+        return 12 * 3600
+
+    now = datetime.now(timezone.utc)
+    for fmt in ("%d %b %Y", "%b %d, %Y", "%d %B %Y", "%B %d, %Y"):
+        try:
+            dt = datetime.strptime(time_str.strip(), fmt).replace(tzinfo=timezone.utc)
+            return max(0.0, (now - dt).total_seconds())
+        except ValueError:
+            continue
+
+    m_vn = re.search(r"(\d{1,2})\s+tháng\s+(\d{1,2}),?\s+(\d{4})", t)
+    if m_vn:
+        try:
+            dt = datetime(int(m_vn.group(3)), int(m_vn.group(2)), int(m_vn.group(1)), tzinfo=timezone.utc)
+            return max(0.0, (now - dt).total_seconds())
+        except ValueError:
+            pass
+
+    return 999999.0
+
+
 def is_within_24h(time_str: str) -> bool:
     if not time_str:
         return False
@@ -202,8 +236,9 @@ def generate_html(results):
 <body>
     <div class="header">
         <h2>📱 Quản Lý Sản Phẩm Tiềm Năng</h2>
-        <p>Quảng cáo mới nhất (24h). Tự động cập nhật qua GitHub Actions.</p>
+        <p>Quảng cáo mới nhất (24h) — Đã sắp xếp mới ra nhất lên đầu.</p>
         <div class="updated">🕒 Cập nhật lần cuối: <strong>{now_str}</strong></div>
+        <button onclick="document.querySelectorAll('.empty-card').forEach(el => el.style.display = el.style.display === 'none' ? 'flex' : 'none')" style="margin-top:10px;padding:6px 14px;border:none;border-radius:6px;background:#1877f2;color:#fff;font-weight:bold;cursor:pointer;">👁️ Ẩn/Hiện Page chưa có QC mới</button>
     </div>
     <div class="grid">
 """
@@ -216,7 +251,7 @@ def generate_html(results):
             "KHÔNG CÓ cái nào mới" in item["Nội dung"] or "Không tìm thấy" in item["Nội dung"]
         ):
             html_content += f"""
-        <div class="card" id="ad_{i}" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
+        <div class="card empty-card" id="ad_{i}" style="background: #fff3f3; justify-content: center; align-items: center; text-align: center; min-height: 200px;">
             <h3 style="color: #d32f2f; margin-bottom: 8px;">{page_name}</h3>
             <p style="color: #333;">{content_escaped}</p>
         </div>
@@ -361,6 +396,14 @@ def main():
                 )
 
         browser.close()
+
+    # Sắp xếp quảng cáo mới ra nhất lên đầu, các page không có QC mới xuống dưới
+    results.sort(
+        key=lambda x: (
+            1 if (x["Link"] == "N/A" and ("KHÔNG CÓ cái nào mới" in x["Nội dung"] or "Không tìm thấy" in x["Nội dung"])) else 0,
+            get_ad_age_seconds(x["Thời gian"]),
+        )
+    )
 
     generate_html(results)
 
